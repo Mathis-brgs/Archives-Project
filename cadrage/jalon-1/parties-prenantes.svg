@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Carte des parties prenantes d’Archives : les élèves et les enseignants subissent le problème, les établissements d’enseignement décident et prescrivent, les subventions paient Archives, et les établissements, les médias et les clients de l’API sont des financeurs à tester.">
+  <defs>
+    <marker id="a-ink" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><path fill="#14202E" d="M0 0 L10 5 L0 10 z"/></marker>
+    <marker id="a-money" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto"><path fill="#1B7A55" d="M0 0 L10 5 L0 10 z"/></marker>
+  </defs>
+  <rect width="1200" height="700" fill="#F2F5F9"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+
+  <!-- Argent (vert) -->
+  <g fill="none" stroke="#1B7A55" stroke-width="6" marker-end="url(#a-money)">
+    <path d="M300 355 L446 355"/>
+  </g>
+  <g fill="none" stroke="#1B7A55" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#a-money)">
+    <path d="M300 105 C400 105 400 320 446 320"/>
+    <path d="M300 605 C400 605 400 390 446 390"/>
+    <path d="M600 160 L600 297"/>
+  </g>
+  <!-- Service et décision (encre) -->
+  <g fill="none" stroke="#14202E" stroke-width="2.5" marker-end="url(#a-ink)">
+    <path d="M750 105 C1035 105 1035 200 1035 291" stroke-dasharray="9 7"/>
+    <path d="M750 355 L894 355"/>
+    <path d="M1035 415 L1035 539"/>
+  </g>
+
+  <!-- Pièces et étiquettes de flux -->
+  <g stroke="#1B7A55" stroke-width="3" fill="#F2F5F9">
+    <circle cx="394" cy="212" r="13" stroke-dasharray="4 3"/>
+    <circle cx="373" cy="355" r="17"/>
+    <circle cx="394" cy="497" r="13" stroke-dasharray="4 3"/>
+    <circle cx="600" cy="228" r="13" stroke-dasharray="4 3"/>
+  </g>
+  <g font-weight="700" fill="#1B7A55" text-anchor="middle">
+    <text x="394" y="217" font-size="15">€</text><text x="373" y="362" font-size="20">€</text><text x="394" y="502" font-size="15">€</text><text x="600" y="233" font-size="15">€</text>
+  </g>
+  <g font-weight="600" font-size="17" fill="#1B7A55">
+    <text x="366" y="330" text-anchor="middle" font-size="17" font-weight="700">subventions</text>
+    <text x="414" y="217" font-size="16">accès API ?</text>
+    <text x="414" y="502" font-size="16">études ?</text>
+    <text x="620" y="233" font-size="16">licence ?</text>
+  </g>
+  <g font-weight="600" font-size="17" fill="#14202E">
+    <text x="823" y="338" text-anchor="middle">outil</text>
+    <text x="1049" y="486">séance</text>
+    <text x="862" y="92" text-anchor="end">prescrit</text>
+  </g>
+
+  <!-- Ceux qui paient -->
+  <g fill="#FFFFFF" stroke="#9FB0C3" stroke-width="2">
+    <rect x="30" y="60" width="270" height="90" rx="14" stroke-dasharray="8 6"/>
+    <rect x="30" y="310" width="270" height="90" rx="14" stroke="#1B7A55" stroke-width="3.5"/>
+    <rect x="30" y="560" width="270" height="90" rx="14" stroke-dasharray="8 6"/>
+    <rect x="450" y="60" width="300" height="96" rx="14"/>
+  </g>
+  <g font-weight="600" font-size="14" letter-spacing="1.6" fill="#4B5B6E">
+    <text x="48" y="88">PAIE ? · SECONDAIRE</text>
+    <text x="48" y="338">PAIE</text>
+    <text x="48" y="588">PAIE ? · INFLUENCE</text>
+    <text x="470" y="88">DÉCIDE · INFLUENCE · PAIE ?</text>
+  </g>
+  <g font-weight="700" font-size="26" fill="#14202E">
+    <text x="48" y="124">Labos, clients API</text>
+    <text x="48" y="374">Subventions</text>
+    <text x="48" y="624">Médias</text>
+    <text x="470" y="122">Établissements</text>
+  </g>
+
+  <text x="470" y="144" font-size="15" fill="#4B5B6E">publics, privés, supérieur</text>
+
+  <!-- Archives -->
+  <rect x="450" y="305" width="300" height="100" rx="16" fill="#14202E"/>
+  <text x="600" y="368" font-weight="700" font-size="42" fill="#F2F5F9" text-anchor="middle">Archives</text>
+
+  <!-- Ceux qui subissent : douleur principale -->
+  <g fill="#FBE9EE" stroke="#C0264B" stroke-width="3.5">
+    <rect x="900" y="295" width="270" height="120" rx="14"/>
+    <rect x="900" y="540" width="270" height="120" rx="14"/>
+  </g>
+  <g font-weight="600" font-size="14" letter-spacing="1.6" fill="#C0264B">
+    <text x="918" y="323">SUBIT · DÉCIDE</text>
+    <text x="918" y="568">SUBIT</text>
+  </g>
+  <g font-weight="700" font-size="26" fill="#14202E">
+    <text x="918" y="358">Enseignants</text>
+    <text x="918" y="603">Élèves</text>
+  </g>
+  <g font-size="16" fill="#14202E">
+    <text x="918" y="386">Pas de support pour</text>
+    <text x="918" y="406">faire comparer les médias</text>
+    <text x="918" y="631">Jugent les médias sur</text>
+    <text x="918" y="651">des impressions</text>
+  </g>
+  <g fill="#C0264B"><circle cx="1170" cy="295" r="17"/><circle cx="1170" cy="540" r="17"/></g>
+  <g font-weight="700" font-size="20" fill="#FFFFFF" text-anchor="middle"><text x="1170" y="302">!</text><text x="1170" y="547">!</text></g>
+
+  <!-- Légende -->
+  <path d="M30 685 L72 685" fill="none" stroke="#1B7A55" stroke-width="4.5" marker-end="url(#a-money)"/>
+  <path d="M250 685 L292 685" fill="none" stroke="#14202E" stroke-width="2.5" marker-end="url(#a-ink)"/>
+  <path d="M470 685 L512 685" fill="none" stroke="#14202E" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#a-ink)"/>
+  <rect x="720" y="673" width="38" height="24" rx="5" fill="#FBE9EE" stroke="#C0264B" stroke-width="3"/>
+  <rect x="990" y="673" width="38" height="24" rx="5" fill="#FFFFFF" stroke="#9FB0C3" stroke-width="2" stroke-dasharray="6 4"/>
+  <g font-size="16" fill="#14202E">
+    <text x="84" y="691">argent</text>
+    <text x="304" y="691">service</text>
+    <text x="524" y="691">décide, prescrit</text>
+    <text x="770" y="691">douleur principale</text>
+    <text x="1040" y="691">hypothèse</text>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+.DS_Store
+_rendu.html
+*.pdf
+.env
+.env.*
+.DS_Store
