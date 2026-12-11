@@ -1,7 +1,7 @@
 # Contribution et regard critique — Pierre Alle (J1)
 
-**Ce que j'ai produit** : [À compléter : ce que tu as produit pour ce jalon, avec des liens vers les fichiers.]
+**Ce que j'ai produit** : la transcription des 6 entretiens exploratoires ([transcriptions](./transcription_interview/)) à partir des enregistrements audio, ainsi que la participation en équipe au cadrage du jalon 1 (reformulation de l'énoncé et paysage concurrentiel dans le [README du jalon 1](./README.md)).
 
-**Ce que je remets en question** : [À compléter : une limite, un doute ou une décision que tu remets en question.]
+**Ce que je remets en question** : Le pivot vers les enseignants en éducation aux médias repose pour l'instant sur un seul entretien ([ITW3](./transcription_interview/ITW3%20-%20cible%2040%20ans%20-%20prof.md)), mené initialement avec un angle grand public avant même l'utilisation de notre [guide d'entretien dédié](./guide-entretien.md). Par ailleurs, ces entretiens exploratoires étant anonymes, ils ne couvrent pas encore le besoin de preuves terrain nommées et vérifiables. Enfin, les retours terrain (notamment [ITW6](./transcription_interview/ITW6%20-%20impliqu%C3%A9%20de%20gauche%20et%20jeune.md)) rappellent que la sélection des médias et des articles comporte toujours un choix éditorial potentiel et que les utilisateurs risquent de s'arrêter aux titres.
 
-**Ce que j'en retiens** : [À compléter : ce que tu retiens pour la suite du projet.]
+**Ce que j'en retiens** : Pour la suite, il est indispensable de mener de nouveaux entretiens ciblés avec des enseignants grâce au [guide d'entretien](./guide-entretien.md) (en notant nom, fonction, établissement et accord explicite), afin de valider concrètement l'usage en classe, le temps de préparation acceptable et la question de la neutralité de la sélection des sources avant de figer la solution.
