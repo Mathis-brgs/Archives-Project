@@ -8,9 +8,9 @@ Archives met en parallèle la façon dont plusieurs médias traitent une même a
 
 ## 1. Énoncé
 
-> **Problème** — Les enseignants qui font de l'éducation aux médias manquent d'un support où leurs élèves comparent eux-mêmes le traitement d'une même actualité par plusieurs médias. Les ressources existantes livrent une analyse déjà faite, reçue passivement, et la façon dont une ligne éditoriale construit l'information reste invisible pour les élèves, qui jugent les médias sur des impressions.
+> **Problème** — Les enseignants qui font de l'éducation aux médias doivent préparer à la main chaque comparaison, comme le montre une séance du CLEMI (2 h 30, extraits choisis à l'avance), et les solutions numériques livrent surtout une analyse toute faite. Un élève qui ne compare pas lui-même risque d'adopter un avis biaisé, formé par quelqu'un d'autre.
 
-> **Solution** — Archives est une expérience interactive où l'élève choisit un événement, voit côte à côte comment plusieurs médias l'ont traité et repère lui-même les différences, d'abord en parcours guidé puis en exploration libre.
+> **Solution** — Archives est une application web interactive où l'élève choisit un événement, voit juxtaposés les traitements qu'en font plusieurs médias et se fait son propre avis, d'abord en parcours guidé puis en exploration libre.
 
 ---
 
@@ -35,23 +35,23 @@ Source modifiable : [parties-prenantes.svg](./parties-prenantes.svg). Le cœur d
 ```mermaid
 quadrantChart
     title Qui fait comparer, et pour qui ?
-    x-axis "Analyse livrée" --> "Comparaison faite par l'utilisateur"
+    x-axis "Document statique, préparé à la main" --> "Outil interactif, automatique, actualité réelle"
     y-axis "Outil d'experts" --> "Pensé pour la classe"
     quadrant-1 "Notre place"
     quadrant-2 "Ressources pédagogiques"
-    quadrant-3 "Produits grand public"
-    quadrant-4 "Outils de recherche"
-    Statu quo: [0.15, 0.75]
-    "CLEMI et Canopé": [0.3, 0.85]
-    Ground News: [0.38, 0.33]
-    data.ina.fr: [0.6, 0.2]
+    quadrant-3 "Données brutes, hors classe"
+    quadrant-4 "Outils interactifs hors classe"
+    Statu quo: [0.1, 0.7]
+    "CLEMI et Canopé": [0.2, 0.85]
+    Ground News: [0.6, 0.4]
+    data.ina.fr: [0.5, 0.2]
     Media Cloud: [0.8, 0.12]
     GDELT: [0.9, 0.05]
     Archives: [0.85, 0.85]
 ```
 
 **Pourquoi ces deux axes** :
-- **Analyse livrée → comparaison faite par l'utilisateur** : c'est le cœur du problème. Les ressources actuelles donnent une conclusion ; nous voulons que l'élève la construise.
+- **Document statique, préparé à la main → outil interactif, automatique, actualité réelle** : c'est le cœur de la différence. Les ressources pédagogiques (CLEMI) font déjà comparer, mais sur des documents choisis et préparés à l'avance ; nous automatisons le regroupement et la mise côte à côte sur l'actualité réelle.
 - **Outil d'experts → pensé pour la classe** : c'est notre cible. Un outil puissant mais réservé aux chercheurs ne sert pas une séance de classe.
 
 ### Alternatives
@@ -59,19 +59,23 @@ quadrantChart
 | Alternative | Type | Ce qu'elle fait | Limite pour notre cible |
 |---|---|---|---|
 | Statu quo : documents, vidéos, revue de presse imprimée | À la main | L'enseignant prépare et commente | Long à préparer ; l'élève reçoit l'analyse |
-| Ressources du CLEMI et de Réseau Canopé | Ressources pédagogiques publiques | Fiches et séquences d'éducation aux médias | À vérifier : comparaison interactive sur un même événement |
+| Ressources du CLEMI et de Réseau Canopé | Ressources pédagogiques publiques | Fiches et séquences d'éducation aux médias, dont des comparaisons du traitement d'un même sujet (ex. CM1-CM2 : deux extraits vidéo de TF1, 2 h 30) | Documents à préparer et à animer, événements choisis à l'avance ; pas d'outil interactif sur l'actualité réelle (à confirmer) |
 | [Ground News](https://ground.news/about) | Produit commercial | Regroupe les articles d'un même événement, affiche un score de biais par média ; offre pour les enseignants | L'analyse est livrée (score de biais) ; échelle politique nord-américaine ; payant |
 | [data.ina.fr](https://data.ina.fr) | Données publiques | Statistiques sur 13 chaînes TV et 7 radios, dont les lieux cités | Audiovisuel seulement ; données, pas une activité de classe |
 | [Media Cloud](https://www.mediacloud.org) | **Open source** | Analyse de la couverture médiatique à grande échelle | À vérifier : outil de chercheurs, pas conçu pour la classe |
 | [GDELT](https://www.gdeltproject.org) | **Données ouvertes** | Événements médiatiques mondiaux | Brut ; couverture française lacunaire (constaté dans notre POC du 30/10/2026) |
 
-Ground News consulté le 05/12/2026. Les lignes marquées « à vérifier » restent à confirmer avant la soutenance.
+Ground News consulté le 05/12/2026 ; séquences du CLEMI repérées le 09/12/2026 (dossier Semaine de la presse 2025). Les lignes marquées « à confirmer » ou « à vérifier » restent à confirmer avant la soutenance.
 
 ### Créer ou contribuer ?
 
-**Créer l'expérience pédagogique**, car aucune alternative ne fait comparer l'élève lui-même sur la presse française.
+**Créer l'expérience pédagogique**, car les ressources existantes (CLEMI) font comparer sur des documents préparés à la main, et les outils automatiques (Ground News) livrent une analyse : à notre connaissance, aucun ne met l'élève devant l'actualité réelle de la presse française de façon interactive (à confirmer).
 **Réutiliser plutôt que refaire les données** : GDELT, data.ina.fr et les flux RSS publics, sous leurs licences.
 **Contribuer** à Media Cloud si une brique s'y prête ; notre propre code est publié sous AGPL-3.0.
+
+---
+
+Suites du point d'étape du 09/12 : [notes et suggestions](./notes-reunion.md).
 
 ---
 

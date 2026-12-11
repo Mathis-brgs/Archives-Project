@@ -6,7 +6,7 @@
   - **Enquêteur** (principal) & **Enquêteur 2** (remarques ponctuelles)
   - **Interviewé 1** : 18 ans, vient de Montigny-le-Bretonneux (78), classe moyenne (père prof, mère travaillant dans une banque), étudiant en licence de géographie à Paris
   - **Interviewé 2** : 18 ans, vient de Montigny-le-Bretonneux (78), classe moyenne, étudiant à la fac
-  - **Interviewé 3 (Samuel)** : 17 ans, habite à Fontenay (arrivé de Colombie), parents classe moyenne, études à Nanterre
+  - **Interviewé 3** : 17 ans, habite à Fontenay (arrivé de Colombie), parents classe moyenne, études à Nanterre
   - **Interviewé 4** : ~18 ans (« pareil »), vient de Montigny-le-Bretonneux (78), classe moyenne
   - **Passant** : intervenant extérieur ponctuel au milieu de l'entretien
 
@@ -34,7 +34,7 @@
 
 **Enquêteur :** OK, super.
 
-**Interviewé 3 (Samuel) :** Moi je m'appelle Samuel, j'ai 17 ans. J'habite à Fontenay mais je viens d'arriver de Colombie. Mes parents classe moyenne, classe moyenne, et là je fais mes études à Nanterre.
+**Interviewé 3 :** Moi je m'appelle [prénom retiré], j'ai 17 ans. J'habite à Fontenay mais je viens d'arriver de Colombie. Mes parents classe moyenne, classe moyenne, et là je fais mes études à Nanterre.
 
 **Enquêteur :** OK, super.
 
